@@ -57,9 +57,9 @@ button.del:hover{background:#fbe1df;box-shadow:none;transform:none}
 <div id="app"></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 <script>
-// 1) Lim inn fra Supabase → Project Settings → API (anon key, aldri service_role)
-const SUPABASE_URL = 'https://DITT-PROSJEKT.supabase.co';
-const SUPABASE_KEY = 'DIN-ANON-KEY';
+// 1) Lim inn fra Supabase → Project Settings → API Keys: Project URL og publishable key (sb_publishable_...). Aldri secret key / service_role.
+const SUPABASE_URL = 'https://vzkmdyeefoxpjzzyryna.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_9ztrnk0BjEYR7vbFI3f4Hg_zhkT5T6P';
 // 2) Valgfritt, men anbefalt: ping-URL fra Healthchecks.io (https://hc-ping.com/<uuid>).
 // Skjermen pinger den hvert minutt bare når alt virker (nett + Supabase). Slutter pingene, får du varsel.
 const HC_URL = '';
